@@ -1,5 +1,6 @@
 # Bannerlord-Ai-influence-Calradia-Orders-preset
-this is an Ai influence preset for Calradio Orders. Mount and blade Bannerlord
+this is an Ai influence preset for Calradia Orders. Mount and blade Bannerlord
 for people who doesnt know how to import ai influence preset. open the save you wanna use this. open the menu and you will see Aİ İNFLUENCE SETTİNGS click that
 now there should be a panel that has opened (when panel opens it doesnt stops the game you need to stop it yourself. if you dont stop it the game resumes and you can get attacked while in the panel) on top you will see world/character/events blah blah blah. click to world then you will see just below the world text there is import (dont confuse it with the world description export/import) you will click the import button then a mini menu will open. select from file then click to choose a file it will open the files explorer. then select the .zip you downloaded and load it and tada everything is good to go now. but there is one thing. i use a mod No aging mod . if you wanna use this you will need this mod or you can delete the eternal youth part if you want (no aging is 25)
 https://www.nexusmods.com/mountandblade2bannerlord/mods/4821 link of no aging
+https://www.nexusmods.com/mountandblade2bannerlord/mods/14739 link of calradia orders
